@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+supabase
+pdfplumber
+sentence-transformers
+numpy
+openai
+pandas
+openpyxl
+python-docx
+Pillow
+pytesseract
+PyMuPDF

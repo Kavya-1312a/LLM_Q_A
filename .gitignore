@@ -1,0 +1,12 @@
+# python files to exclude
+config.py
+.env
+backend/.env
+frontend/.env
+uploads/
+# virtual environment folders
+venv/
+.venv
+.venv/
+__pycache__/
+node_modules/
